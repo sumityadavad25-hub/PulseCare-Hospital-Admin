@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist/hospital-admin/browser",
+  "rewrites": [
+    {
+      "source": "/:page(departments|doctors|patients|availability-slots|appointments|schedule)",
+      "destination": "/index.html"
+    }
+  ]
+}
