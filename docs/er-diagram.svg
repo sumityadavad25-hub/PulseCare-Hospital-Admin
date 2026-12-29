@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 660" role="img" aria-label="Hospital database entity relationship diagram">
+<rect width="950" height="660" fill="#f3f6fa"/>
+<text x="30" y="31" font-family="Arial" font-size="17" font-weight="bold" fill="#19364e">Hospital administration · Entity relationships</text>
+<g fill="none" stroke="#5089a4" stroke-width="2"><path d="M275 110 H340"/><path d="M585 110 H650"/><path d="M780 220 V375"/><path d="M465 245 V325 H615 V435 H650"/><path d="M275 500 H650"/></g>
+<g font-family="Arial" font-size="11" fill="#426b82"><text x="279" y="101">1 : N</text><text x="590" y="101">1 : N</text><text x="788" y="300">1 : N</text><text x="489" y="318">1 : N</text><text x="420" y="492">1 : N</text></g>
+<rect x="33" y="59" width="245" height="163" rx="12" fill="#dce5ed"/>
+<rect x="30" y="55" width="245" height="163" rx="12" fill="white" stroke="#cadce7"/>
+<path d="M30 67 Q30 55 42 55 H263 Q275 55 275 67 V89 H30Z" fill="#246c91"/>
+<text x="43" y="78" font-family="Arial" font-size="13" font-weight="bold" fill="white">DEPARTMENT</text>
+<text x="44" y="108" font-family="Arial" font-size="13" fill="#28435a">id  PK</text>
+<text x="44" y="132" font-family="Arial" font-size="13" fill="#28435a">code  UK</text>
+<text x="44" y="156" font-family="Arial" font-size="13" fill="#28435a">name</text>
+<text x="44" y="180" font-family="Arial" font-size="13" fill="#28435a">location</text>
+<text x="44" y="204" font-family="Arial" font-size="13" fill="#28435a">active</text>
+<rect x="343" y="59" width="245" height="211" rx="12" fill="#dce5ed"/>
+<rect x="340" y="55" width="245" height="211" rx="12" fill="white" stroke="#cadce7"/>
+<path d="M340 67 Q340 55 352 55 H573 Q585 55 585 67 V89 H340Z" fill="#246c91"/>
+<text x="353" y="78" font-family="Arial" font-size="13" font-weight="bold" fill="white">DOCTOR</text>
+<text x="354" y="108" font-family="Arial" font-size="13" fill="#28435a">id  PK</text>
+<text x="354" y="132" font-family="Arial" font-size="13" fill="#28435a">code  UK</text>
+<text x="354" y="156" font-family="Arial" font-size="13" fill="#28435a">full_name</text>
+<text x="354" y="180" font-family="Arial" font-size="13" fill="#28435a">qualification</text>
+<text x="354" y="204" font-family="Arial" font-size="13" fill="#28435a">phone / email</text>
+<text x="354" y="228" font-family="Arial" font-size="13" fill="#28435a">department_id  FK</text>
+<text x="354" y="252" font-family="Arial" font-size="13" fill="#28435a">active</text>
+<rect x="653" y="59" width="260" height="163" rx="12" fill="#dce5ed"/>
+<rect x="650" y="55" width="260" height="163" rx="12" fill="white" stroke="#cadce7"/>
+<path d="M650 67 Q650 55 662 55 H898 Q910 55 910 67 V89 H650Z" fill="#246c91"/>
+<text x="663" y="78" font-family="Arial" font-size="13" font-weight="bold" fill="white">AVAILABILITY SLOT</text>
+<text x="664" y="108" font-family="Arial" font-size="13" fill="#28435a">id  PK</text>
+<text x="664" y="132" font-family="Arial" font-size="13" fill="#28435a">doctor_id  FK</text>
+<text x="664" y="156" font-family="Arial" font-size="13" fill="#28435a">slot_date</text>
+<text x="664" y="180" font-family="Arial" font-size="13" fill="#28435a">start_time / end_time</text>
+<text x="664" y="204" font-family="Arial" font-size="13" fill="#28435a">status</text>
+<rect x="33" y="379" width="245" height="235" rx="12" fill="#dce5ed"/>
+<rect x="30" y="375" width="245" height="235" rx="12" fill="white" stroke="#cadce7"/>
+<path d="M30 387 Q30 375 42 375 H263 Q275 375 275 387 V409 H30Z" fill="#246c91"/>
+<text x="43" y="398" font-family="Arial" font-size="13" font-weight="bold" fill="white">PATIENT</text>
+<text x="44" y="428" font-family="Arial" font-size="13" fill="#28435a">id  PK</text>
+<text x="44" y="452" font-family="Arial" font-size="13" fill="#28435a">code  UK</text>
+<text x="44" y="476" font-family="Arial" font-size="13" fill="#28435a">full_name</text>
+<text x="44" y="500" font-family="Arial" font-size="13" fill="#28435a">date_of_birth</text>
+<text x="44" y="524" font-family="Arial" font-size="13" fill="#28435a">gender</text>
+<text x="44" y="548" font-family="Arial" font-size="13" fill="#28435a">phone / email</text>
+<text x="44" y="572" font-family="Arial" font-size="13" fill="#28435a">address</text>
+<text x="44" y="596" font-family="Arial" font-size="13" fill="#28435a">active</text>
+<rect x="653" y="379" width="260" height="235" rx="12" fill="#dce5ed"/>
+<rect x="650" y="375" width="260" height="235" rx="12" fill="white" stroke="#cadce7"/>
+<path d="M650 387 Q650 375 662 375 H898 Q910 375 910 387 V409 H650Z" fill="#246c91"/>
+<text x="663" y="398" font-family="Arial" font-size="13" font-weight="bold" fill="white">APPOINTMENT</text>
+<text x="664" y="428" font-family="Arial" font-size="13" fill="#28435a">id  PK</text>
+<text x="664" y="452" font-family="Arial" font-size="13" fill="#28435a">number  UK</text>
+<text x="664" y="476" font-family="Arial" font-size="13" fill="#28435a">patient_id  FK</text>
+<text x="664" y="500" font-family="Arial" font-size="13" fill="#28435a">doctor_id  FK</text>
+<text x="664" y="524" font-family="Arial" font-size="13" fill="#28435a">slot_id  FK</text>
+<text x="664" y="548" font-family="Arial" font-size="13" fill="#28435a">appointment_date</text>
+<text x="664" y="572" font-family="Arial" font-size="13" fill="#28435a">reason / status</text>
+<text x="664" y="596" font-family="Arial" font-size="13" fill="#28435a">created_at</text>
+</svg>

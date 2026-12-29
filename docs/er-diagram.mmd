@@ -1,0 +1,53 @@
+erDiagram
+ DEPARTMENT ||--o{ DOCTOR : employs
+ DOCTOR ||--o{ AVAILABILITY_SLOT : offers
+ PATIENT ||--o{ APPOINTMENT : attends
+ DOCTOR ||--o{ APPOINTMENT : conducts
+ AVAILABILITY_SLOT ||--o{ APPOINTMENT : historical_reservations
+ DEPARTMENT {
+  bigint id PK
+  varchar code UK
+  varchar name
+  varchar location
+  boolean active
+ }
+ DOCTOR {
+  bigint id PK
+  varchar code UK
+  varchar full_name
+  varchar qualification
+  varchar phone
+  varchar email
+  bigint department_id FK
+  boolean active
+ }
+ PATIENT {
+  bigint id PK
+  varchar code UK
+  varchar full_name
+  date date_of_birth
+  varchar gender
+  varchar phone
+  varchar email
+  varchar address
+  boolean active
+ }
+ AVAILABILITY_SLOT {
+  bigint id PK
+  bigint doctor_id FK
+  date slot_date
+  time start_time
+  time end_time
+  varchar status
+ }
+ APPOINTMENT {
+  bigint id PK
+  varchar number UK
+  bigint patient_id FK
+  bigint doctor_id FK
+  bigint slot_id FK
+  date appointment_date
+  varchar reason
+  varchar status
+  datetime created_at
+ }

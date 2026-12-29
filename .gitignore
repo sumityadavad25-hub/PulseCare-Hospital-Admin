@@ -1,0 +1,14 @@
+**/node_modules/
+**/dist/
+**/.angular/
+**/target/
+**/out-tsc/
+.env
+.env.*
+!.env.example
+*.log
+.idea/
+.vscode/
+*.iml
+
+backend/src/main/resources/application.properties

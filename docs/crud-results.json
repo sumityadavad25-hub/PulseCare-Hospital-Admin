@@ -1,0 +1,110 @@
+{
+  "result": "PASS",
+  "checks": [
+    {
+      "scenario": "Create department",
+      "expected": 201,
+      "actual": 201
+    },
+    {
+      "scenario": "Read department",
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "scenario": "Update department",
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "scenario": "Reject duplicate department code",
+      "expected": 409,
+      "actual": 409
+    },
+    {
+      "scenario": "Create doctor",
+      "expected": 201,
+      "actual": 201
+    },
+    {
+      "scenario": "Read doctor",
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "scenario": "Update doctor",
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "scenario": "Create patient",
+      "expected": 201,
+      "actual": 201
+    },
+    {
+      "scenario": "Read patient",
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "scenario": "Update patient",
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "scenario": "Create slot",
+      "expected": 201,
+      "actual": 201
+    },
+    {
+      "scenario": "Read slot",
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "scenario": "Reject overlapping slot",
+      "expected": 409,
+      "actual": 409
+    },
+    {
+      "scenario": "Update slot",
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "scenario": "Reject unavailable booking",
+      "expected": 409,
+      "actual": 409
+    },
+    {
+      "scenario": "Delete unused slot",
+      "expected": 204,
+      "actual": 204
+    },
+    {
+      "scenario": "Reject past slot",
+      "expected": 400,
+      "actual": 400
+    },
+    {
+      "scenario": "Delete unused patient",
+      "expected": 204,
+      "actual": 204
+    },
+    {
+      "scenario": "Delete unused doctor",
+      "expected": 204,
+      "actual": 204
+    },
+    {
+      "scenario": "Delete unused department",
+      "expected": 204,
+      "actual": 204
+    },
+    {
+      "scenario": "Reject malformed phone",
+      "expected": 400,
+      "actual": 400
+    }
+  ]
+}

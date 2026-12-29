@@ -1,0 +1,15 @@
+{
+  "database": "MySQL 8.4.4 InnoDB",
+  "scenario": "Two simultaneous booking requests for one slot",
+  "expectedHttp": [
+    201,
+    409
+  ],
+  "actualHttp": [
+    201,
+    409
+  ],
+  "slotAfterBooking": "BOOKED",
+  "slotAfterCancellation": "AVAILABLE",
+  "result": "PASS"
+}
